@@ -1,1 +1,1 @@
-Welcome to the SE_final_project wiki!
+Welcome to the LabChana wiki!
